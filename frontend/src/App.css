@@ -1,0 +1,44 @@
+body {
+  font-family: "Mukta", sans-serif;
+  background: linear-gradient(to bottom right, #ffefd5, #ffe4b5);
+  color: #333;
+}
+
+.deva-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #d35400; /* deep saffron */
+}
+
+header p {
+  font-style: italic;
+  color: #8e44ad; /* purple inspired by Indian textiles */
+}
+
+button {
+  background-color: #e67e22; /* burnt orange */
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:disabled {
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+}
+
+.deva-output pre {
+  background: #fef9e7;
+  padding: 15px;
+  border-radius: 8px;
+  white-space: pre-wrap;
+}
